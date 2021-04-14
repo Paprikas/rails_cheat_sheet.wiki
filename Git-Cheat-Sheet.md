@@ -21,3 +21,7 @@ Open the global configuration file in a text editor for manual editing.
 `git config --global --edit`
 
 Source https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
+
+Remove file from the work tree
+
+`git update-index --skip-worktree config/database.yml`
