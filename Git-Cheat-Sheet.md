@@ -25,3 +25,7 @@ Source https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
 Remove file from the work tree
 
 `git update-index --skip-worktree config/database.yml`
+
+Check SSH authentication
+
+`ssh -T git@github.com`
