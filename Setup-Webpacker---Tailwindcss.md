@@ -59,7 +59,9 @@ To enable css support
 
 ```bash
 yarn add css-loader mini-css-extract-plugin css-minimizer-webpack-plugin
+```
 
+```js
 // config/webpack/base.js
 const { webpackConfig, merge } = require('@rails/webpacker')
 const customConfig = {
@@ -69,6 +71,69 @@ const customConfig = {
 }
 
 module.exports = merge(webpackConfig, customConfig)
+```
+
+## Tailwind CSS
+
+[Installation Guide](https://tailwindcss.com/docs/installation)
+
+Add packages
+
+```
+yarn add tailwindcss@latest postcss@latest autoprefixer@latest postcss-import@latest
+```
+
+Create postcss.config.js
+
+```js
+// postcss.config.js
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  }
+}
+```
+
+Generate Tailwind CSS config file
+
+```bash
+npx tailwindcss init
+```
+
+Replace with these values (don't forget to revise them)
+
+```js
+module.exports = {
+  purge: {
+    enabled: ["production", "staging"].includes(process.env.NODE_ENV),
+    content: [
+      './**/*.html.erb',
+      './app/helpers/**/*.rb',
+      './app/javascript/**/*.js',
+    ],
+  },
+  darkMode: false, // or 'media' or 'class'
+  theme: {
+    extend: {},
+  },
+  variants: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+Update postcss.config.js
+
+```
+module.exports = {
+  plugins: [
+    require('postcss-import'),
+    require('tailwindcss'),
+    require('autoprefixer'),
+  ]
+}
 ```
 
 # Troubleshooting
