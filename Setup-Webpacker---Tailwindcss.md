@@ -160,6 +160,10 @@ module.exports = {
 }
 ```
 
+TLDR
+
+sass sass-loader postcss-loader
+
 # Troubleshooting
 
 If you have issues with undefined `merge`, add this to your `config/webpack/base.js`
