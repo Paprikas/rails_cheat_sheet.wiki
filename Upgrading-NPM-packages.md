@@ -1,2 +1,3 @@
 1. Use `yarn upgrade-interactive` to upgrade interactively
 2. Use `npm outdated` to bump major versions
+3. Run `yarn` to install new versions
