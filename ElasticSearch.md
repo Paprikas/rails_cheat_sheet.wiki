@@ -8,4 +8,8 @@ curl http://localhost:9200/INDEX/_doc/1\?pretty
 
 Get Index mappings
 
-curl http://localhost:9200/INDEX/questions_test?pretty
+curl http://localhost:9200/INDEX?pretty
+
+Get Indexed records
+
+curl http://localhost:9200/INDEX/_search?pretty
