@@ -17,3 +17,13 @@ heroku pg:reset DATABASE_URL --confirm APP_NAME
 heroku run rake db:migrate
 heroku run rake db:seed
 ```
+
+# Addons
+
+Docs https://devcenter.heroku.com/articles/managing-add-ons
+
+Create addon named REDIS_SIDEKIQ
+
+```
+heroku addons:create heroku-redis:mini --as REDIS_SIDEKIQ
+```
