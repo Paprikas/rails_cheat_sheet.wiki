@@ -27,3 +27,9 @@ Create addon named REDIS_SIDEKIQ
 ```
 heroku addons:create heroku-redis:mini --as REDIS_SIDEKIQ
 ```
+
+# Change stack
+
+```
+heroku stack:set heroku-20 --app HEROKU_APP_NAME
+```
